@@ -1,0 +1,54 @@
+[
+    {
+        "name": "search_web_free",
+        "description": "Performs a free web search using DuckDuckGo via the local advanced agent. No API key required.",
+        "parameters": {
+            "type": "OBJECT",
+            "properties": {
+                "query": {
+                    "type": "STRING",
+                    "description": "The search query"
+                },
+                "max_results": {
+                    "type": "INTEGER",
+                    "description": "Number of results to return (default: 5)"
+                }
+            },
+            "required": [
+                "query"
+            ]
+        }
+    },
+    {
+        "name": "scrape_url_advanced",
+        "description": "Scrapes a URL using the advanced local agent (Trafilatura engine).",
+        "parameters": {
+            "type": "OBJECT",
+            "properties": {
+                "url": {
+                    "type": "STRING",
+                    "description": "The URL to scrape"
+                }
+            },
+            "required": [
+                "url"
+            ]
+        }
+    },
+    {
+        "name": "deep_research",
+        "description": "Conducts a deep research session on a topic: searches, scrapes top links, and returns a compiled summary.",
+        "parameters": {
+            "type": "OBJECT",
+            "properties": {
+                "topic": {
+                    "type": "STRING",
+                    "description": "The topic to research"
+                }
+            },
+            "required": [
+                "topic"
+            ]
+        }
+    }
+]

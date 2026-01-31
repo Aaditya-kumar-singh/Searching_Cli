@@ -1,0 +1,15 @@
+{
+    "name": "tor_fetch",
+    "description": "Fetch webpage content through Tor network for anonymity",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "url": {
+                "type": "string"
+            }
+        },
+        "required": [
+            "url"
+        ]
+    }
+}

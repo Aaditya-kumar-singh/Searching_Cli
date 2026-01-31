@@ -1,0 +1,25 @@
+{
+    "name": "osint_lookup",
+    "description": "Perform OSINT lookups for CVEs, IP reputation, or GitHub repositories via specialized dorks.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "target": {
+                "type": "string",
+                "description": "CVE-ID, IP Address, or Keyword"
+            },
+            "type": {
+                "type": "string",
+                "enum": [
+                    "cve",
+                    "github",
+                    "general"
+                ],
+                "default": "general"
+            }
+        },
+        "required": [
+            "target"
+        ]
+    }
+}

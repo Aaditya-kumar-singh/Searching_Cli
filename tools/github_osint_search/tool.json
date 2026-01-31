@@ -1,0 +1,15 @@
+{
+    "name": "github_osint_search",
+    "description": "Search GitHub for security research and exploit repositories",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "query": {
+                "type": "string"
+            }
+        },
+        "required": [
+            "query"
+        ]
+    }
+}

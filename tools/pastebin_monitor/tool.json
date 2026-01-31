@@ -1,0 +1,15 @@
+{
+    "name": "pastebin_monitor",
+    "description": "Monitor public paste sites for leaked credentials or mentions (defensive)",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "keyword": {
+                "type": "string"
+            }
+        },
+        "required": [
+            "keyword"
+        ]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "analyze_file",
+    "description": "Analyze a local file (Text or PDF) and extract its content for the agent to read.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "filepath": {
+                "type": "string",
+                "description": "Absolute path to the file"
+            }
+        },
+        "required": [
+            "filepath"
+        ]
+    }
+}

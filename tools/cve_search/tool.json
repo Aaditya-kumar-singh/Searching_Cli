@@ -1,0 +1,20 @@
+{
+    "name": "cve_search",
+    "description": "Search recent CVEs using public vulnerability feeds",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "keyword": {
+                "type": "string",
+                "description": "Product, vendor, or vulnerability keyword"
+            },
+            "limit": {
+                "type": "integer",
+                "default": 5
+            }
+        },
+        "required": [
+            "keyword"
+        ]
+    }
+}

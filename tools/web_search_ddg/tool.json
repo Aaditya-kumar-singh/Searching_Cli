@@ -1,0 +1,20 @@
+{
+    "name": "web_search_ddg",
+    "description": "Search the web using DuckDuckGo without any API key",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "query": {
+                "type": "string",
+                "description": "Search query"
+            },
+            "max_results": {
+                "type": "integer",
+                "default": 5
+            }
+        },
+        "required": [
+            "query"
+        ]
+    }
+}
